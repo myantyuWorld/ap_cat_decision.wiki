@@ -16,7 +16,7 @@ Welcome to the ap_cat_decision wiki!
 | No | 工数 |
 | - | - |
 | 1 | 1 |
-| 2 | 2.5 |
+| 2 | 5.0 |
 | 3 | 2 |
 | 4 | 1 |
 | 5 | 5 |
