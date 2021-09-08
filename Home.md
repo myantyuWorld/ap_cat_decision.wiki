@@ -26,6 +26,8 @@ Welcome to the ap_cat_decision wiki!
 | 9 |  |
 |  |  |
 
+・ min, maxで出して、その平均で出してみる
+・ 確度が低いものをマージン撮らせてもらいたいです。
 
 ---
 
