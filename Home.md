@@ -25,6 +25,26 @@ Welcome to the ap_cat_decision wiki!
 [本記事を参考に、モデル構築してもらう](https://qiita.com/PoodleMaster/items/5f2cc3248c03b03821b8)  
 - [ ] [6]YOLOマシン環境構築
 - [ ] [7]APIキックしたら、YOLO分析し、Teamsに通知するPGを開発(yoloのdetect.py)をちょいといじればできそう
+```
+flaskで、写真受け取り、保存し、"python detect.py --source {file path}"を叩くAPIを作成し、
+detect.pyの中をちょっといじって、Teamsに通知するように修正したらよさそう
+```
+
+■ detect.py  
+```
+純正だと、特定フォルダの特定ファイルパスを引数に当該PGを呼び出すと、写真に矩形を描画して、新しい画像として保存する
+そこの処理はいらないので、なにか物体を検知して、それが"yakulto"ラベルだったら、Teams通知するように改修すればよさそう
+↓
+L133付近
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+               # Print results
+                for c in det[:, -1].unique():
+                    n = (det[:, -1] == c).sum()  # detections per class ★ n == "yakulto"だったら、Teams通知するように改修する
+                    s += f"{n} {names[int(c)]}{'s' * (n > 1)}, "  # add to string
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+```
+
+
 - [ ] [8]TBD
 
 ---
