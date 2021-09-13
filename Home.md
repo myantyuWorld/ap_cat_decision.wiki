@@ -1,14 +1,22 @@
 Welcome to the ap_cat_decision wiki!
 
+# 使用技術
+
+```
+raspberrypi + motion + shell
+flask + subprocess run
+yolov5 + teams通知
+```
+
 # 実装タスク
 
 - [X] [1]ラズパイ環境構築  
 ・ 環境構築済み、社内に持っていき、wifiにつながせてもらえば完了  
-　 ※ 社内に持って行ったあとは、仮想ラズパイでラズパイ側の製造を進めることにする予定
 
 - [ ] [2]動体検出プログラム作成   
 ・ 動体検知が、写真撮影、YOLO側の分析開始トリガー用APIを叩くタイミング  
 ・ https://qiita.com/seri28/items/3ae4a2c87e352e976b46  
+
 
 - [ ] [3]検出したら、写真撮影し、API叩く（YOLOマシン）  
 ・ 写真撮影したら、ローカルの特定フォルダに日付フォルダを作成し保存する（← モデル構築用の写真として使用する）  
