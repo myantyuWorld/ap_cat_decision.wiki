@@ -30,6 +30,10 @@ yolov5 + teams通知
 
 - [ ] [5]写真使って、分析かける（その際の過程などは記録化[google colabにて]   
 [本記事を参考に、モデル構築してもらう](https://qiita.com/PoodleMaster/items/5f2cc3248c03b03821b8)  
+↑　はだめ  
+社内でやります  
+https://www.alpha.co.jp/blog/202108_02  
+https://github.com/ultralytics/yolov5/wiki/Train-Custom-Data  
 - [ ] [6]YOLOマシン環境構築
 - [ ] [7]APIキックしたら、YOLO分析し、Teamsに通知するPGを開発(yoloのdetect.py)をちょいといじればできそう
 ```
