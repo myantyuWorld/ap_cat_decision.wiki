@@ -10,22 +10,22 @@
 
 # 1. raspberrypi設定
 
-まずは、raspberrypiをインストールします。詳細は割愛。  
-その後、"motion"(*)をインストールします。motionは動体検知で写真撮影ができるモジュールですが、設定で検知した際、リクエストする
-curlを設定できます。この設定に、サーバー側PGを指定します(flaskのURL)
+まずは、raspberrypiをインストールします。詳細は割愛。   
+その後、"motion"(*)をインストールします。motionは動体検知で写真撮影ができるモジュールですが、設定で検知した際、リクエストする  
+curlを設定できます。この設定に、サーバー側PGを指定します(flaskのURL)  
 
 (*) : [Motion](https://motion-project.github.io/index.html)
 
-# motion設定
+## motion設定
 
-動体検知し、写真撮影した際にHTTPリクエストする設定を記述します
-以下のファイルに記述すると、動体検知のタイミングで設定したURLに画像つきでHTTPリクエストするようになります。
-/etc/motion/motion.conf
+動体検知し、写真撮影した際にHTTPリクエストする設定を記述します  
+以下のファイルに記述すると、動体検知のタイミングで設定したURLに画像つきでHTTPリクエストするようになります。  
+/etc/motion/motion.conf   
 ```
 on_picture_save curl -X POST -H -F "imageFile=@%f" http://hogehoge
 ```
 
-# server側設定
+# 2. server側設定
 
 ## 写真保存処理
 次は、raspberrypiから送信された写真をサーバーに保存する処理を記述します。  
