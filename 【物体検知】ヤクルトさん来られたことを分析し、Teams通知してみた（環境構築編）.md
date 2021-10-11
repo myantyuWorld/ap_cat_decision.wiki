@@ -41,4 +41,8 @@ on_picture_save curl -X POST -H -F "imageFile=@%f" http://hogehoge
 
 ## YoloV5解析処理
 
-最後に、実際に画像を引数にして、YoloV5
+最後に、実際に画像を引数にして、YoloV5分析処理(*)を実行します。  
+Yolov5についての詳細は「[yolov5](https://github.com/ultralytics/yolov5)」を参照（ダニエル・グレイグカッコいい）
+[実行できるサンプルはこちら](https://ultralytics.com/yolov5)
+
+(*) : すでに学習済みのモデルがあるので、今回はこちらを使用して実行してみます。
